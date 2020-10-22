@@ -1,6 +1,7 @@
 # Ecommerce
 
 ## В GTM помещаем на необходимые условия:
+
 ```
 <script async src="https://shopnetic.com/js/embed/loader.js"></script>
 <script>
@@ -20,6 +21,7 @@
 // text - поисковый запрос
 
 Пример searchObj:
+
 ```
 {
 	partner: 'mvideo',
@@ -40,6 +42,7 @@
 // brand - бренд (например iPhone, Samsung)
 
 Пример brandObj:
+
 ```
 {
 	partner: 'mvideo',
@@ -60,6 +63,7 @@
 // availability - доступность (например in-stock, out-of-stock)
 
 Пример productObj:
+
 ```
 {
 	partner: 'mvideo',
@@ -83,6 +87,7 @@
 
 
 ## Поиск по магазину (type='search')
+
 ```
 <script async src="https://shopnetic.com/js/embed/loader.js"></script>
 <script>
@@ -96,6 +101,7 @@
 ```
 
 ## Посещение каталога (type='category')
+
 ```
 <script async src="https://shopnetic.com/js/embed/loader.js"></script>
 <script>
@@ -109,6 +115,7 @@
 ```
 
 ## Посещение страницы бренда (type='brand')
+
 ```
 <script async src="https://shopnetic.com/js/embed/loader.js"></script>
 <script>
@@ -122,6 +129,7 @@
 ```
 
 ## Страница подробной информации о товаре (type='detail')
+
 ```
 <script async src="https://shopnetic.com/js/embed/loader.js"></script>
 <script>
@@ -144,6 +152,7 @@
 ```
 
 ## Добавлении товара в избранное (type='favourite')
+
 ```
 <script async src="https://shopnetic.com/js/embed/loader.js"></script>
 
@@ -164,6 +173,7 @@
 ```
 
 ## Добавлении товара в корзину (type='add')
+
 ```
 <script async src="https://shopnetic.com/js/embed/loader.js"></script>
 
@@ -183,7 +193,8 @@
 </script>
 ```
 
-## Начало оформления заказа (type='checkout').
+## Начало оформления заказа (type='checkout')
+
 ```
 <script async src="https://shopnetic.com/js/embed/loader.js"></script>
 
@@ -229,6 +240,7 @@
 
 
 ## Успешное завершение покупки (type='purchase'). Последнее действие заказа!
+
 ```
 <script async src="https://shopnetic.com/js/embed/loader.js"></script>
 
