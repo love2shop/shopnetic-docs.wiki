@@ -45,7 +45,8 @@
 ```
 <script>
     antc.run("antc.story.add", {
-        // story: :id:, // где :id: - идентификатор контента при интеграции с ЧПУ
+        // story: :id:,
+        // где :id: - идентификатор контента при интеграции с ЧПУ
         title: "antc__content-title",
         text: "antc__content-text",
         recommend: [{
@@ -112,7 +113,8 @@
 
 <script>
     antc.run("antc.story.add", {
-        // story: :id:, // где :id: - идентификатор контента при интеграции с ЧПУ
+        // story: :id:,
+        // где :id: - идентификатор контента при интеграции с ЧПУ
         title: "antc__content-title",
         text: "antc__content-text",
         recommend: [{
